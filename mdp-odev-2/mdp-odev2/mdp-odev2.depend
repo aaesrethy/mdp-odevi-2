@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1759861484 source:c:\users\aaesr\onedrive\masaüstü\mdp-odev-2\mdp-odev2\main.c
+	<stdio.h>
+	<unistd.h>
+
